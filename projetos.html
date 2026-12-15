@@ -5,6 +5,45 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Meus projetos</title>
   <link rel="stylesheet" href="style.css">
+  <style>
+    .projetos {
+      display: grid;
+      gap: 1.25rem;
+      text-align: left;
+    }
+
+    .projeto {
+      border: 1px solid rgba(128, 128, 128, 0.4);
+      border-radius: 12px;
+      padding: 1.25rem;
+    }
+
+    .projeto h3 {
+      margin-top: 0;
+    }
+
+    .tecnologias {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      list-style: none;
+      padding: 0;
+      margin: 1rem 0;
+    }
+
+    .tecnologias li {
+      border: 1px solid rgba(128, 128, 128, 0.5);
+      border-radius: 999px;
+      padding: 0.2rem 0.75rem;
+      font-size: 0.9rem;
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+  </style>
 </head>
 <body>
   <main>
@@ -15,12 +54,39 @@
     </header>
     <nav class="botoes" aria-label="Navegação principal">
       <a class="btn" href="sobre.html">Sobre mim</a>
-      <a class="btn" href="https://drive.google.com/drive/folders/1GZhFWcrakQAAX0sjKw-bZWyIt_m1CzaY" target="_blank" rel="noopener">Veja meus projetos</a>
+      <a class="btn" href="projetos.html">Veja meus projetos</a>
       <a class="btn" href="https://drive.google.com/drive/folders/1hjaF1EooUSYJDW2DxdFqqINKVsi1pJM4" target="_blank" rel="noopener">Acesse os meus certificados</a>
     </nav>
     <section class="conteudo">
       <h2>Meus projetos</h2>
-      <div class="projetos"></div>
+      <div class="projetos">
+        <article class="projeto">
+          <h3>Formulário com Validação</h3>
+          <p>Formulário de inscrição responsivo, feito em dupla, que valida telefone, e-mail, CPF e data de nascimento em tempo real. Inclui tema claro e escuro. Fiquei responsável pelo HTML e CSS, e o JavaScript foi feito com meu colega de dupla.</p>
+          <ul class="tecnologias">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+          </ul>
+          <div class="links">
+            <a class="btn" href="https://safdutra.github.io/formul-rio-trilhas/" target="_blank" rel="noopener">Ver projeto</a>
+            <a class="btn" href="https://github.com/safdutra/formul-rio-trilhas" target="_blank" rel="noopener">Código no GitHub</a>
+          </div>
+        </article>
+
+        <article class="projeto">
+          <h3>Exercícios e projetos das aulas</h3>
+          <p>Atividades desenvolvidas durante o Programa Trilhas.</p>
+          <ul class="tecnologias">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+          </ul>
+          <div class="links">
+            <a class="btn" href="https://drive.google.com/drive/folders/1GZhFWcrakQAAX0sjKw-bZWyIt_m1CzaY" target="_blank" rel="noopener">Ver pasta</a>
+          </div>
+        </article>
+      </div>
     </section>
   </main>
   <footer>
